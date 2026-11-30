@@ -14,7 +14,7 @@
 <br/>
 
 **Lead Systems Architect:** **Fabio Malagutti** ([fabiomalagutti27@gmail.com](mailto:fabiomalagutti27@gmail.com))  
-**Systems QA & Security Co-Architect:** **Alessandro** (`@MiServeRDC`)  
+**Systems QA & Security Co-Architect:** **Alessandro Nicolini** (`@MiServeRDC`)  
 **Domain Focus:** Industrial Edge AI, Autonomous Robotics & Spatial Digital Twins / Smart Facilities
 
 <br/>
@@ -212,7 +212,7 @@ The engine was evaluated across 4 heterogeneous hardware tiers under identical m
 
 - 📄 **[Technical Architecture Whitepaper](docs/WHITEPAPER.md):** Formal mathematical formulation of dual-homographies, spatial graph algebra, and Signal Temporal Logic.
 - 📊 **[Complete Benchmark Report (Phases 202–219)](docs/BENCHMARK_REPORT.md):** In-depth analysis of all 17 empirical test suites, dataset provenance, and memory stability proofs.
-- 📜 **[Dual-Authorship & IP Statement](docs/DUAL_AUTHORSHIP_STATEMENT.md):** Formal attribution statement between Fabio Malagutti (Lead Architect) and Alessandro (QA & Security).
+- 📜 **[Dual-Authorship & IP Statement](docs/DUAL_AUTHORSHIP_STATEMENT.md):** Formal attribution statement between Fabio Malagutti (Lead Architect) and Alessandro Nicolini (QA & Security).
 - 🏷️ **[Product & Feature Catalog](docs/PRODUCT_FEATURE_CATALOG.md):** Comprehensive feature catalog covering physical security, robotics, and industrial digital twins.
 - ⚙️ **[MCP Context-Mode JSON Schema](schemas/mcp_context_mode_schema.json):** Formal JSON-Schema specifications for the 29 Model Context Protocol tools.
 - 🎬 **[Showcase Recording Guide](docs/SHOWCASE_DEMO_RECORDING_GUIDE.md):** Step-by-step reproduction guide for multi-camera 3D recordings.
@@ -233,5 +233,5 @@ The engine was evaluated across 4 heterogeneous hardware tiers under identical m
 
 <div align="center">
   <b>Lead Systems Architect:</b> Fabio Malagutti • <a href="mailto:fabiomalagutti27@gmail.com">fabiomalagutti27@gmail.com</a><br/>
-  <b>Systems QA & Security Co-Architect:</b> Alessandro (<code>@MiServeRDC</code>)
+  <b>Systems QA & Security Co-Architect:</b> Alessandro Nicolini (<code>@MiServeRDC</code>)
 </div>

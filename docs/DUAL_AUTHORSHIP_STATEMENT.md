@@ -12,7 +12,7 @@
 
 This formal statement delineates the collaborative roles, intellectual contributions, and proprietary intellectual property (IP) framework governing the development of the **Spatiotemporal Semantic MCP Engine**. 
 
-Developed as a private high-technology R&D initiative in memory-safe systems programming, multi-sensor spatial computing, and agentic artificial intelligence, the project represents the joint work of **Fabio Malagutti** and **Alessandro**.
+Developed as a private high-technology R&D initiative in memory-safe systems programming, multi-sensor spatial computing, and agentic artificial intelligence, the project represents the joint work of **Fabio Malagutti** and **Alessandro Nicolini**.
 
 ---
 
@@ -33,7 +33,7 @@ Developed as a private high-technology R&D initiative in memory-safe systems pro
 |   - Zero-copy UMA memory pipeline (Apple VideoToolbox, NVDEC, Apache Arrow IPC).                       |
 |   - Authoring of the Technical Architecture Whitepaper and Systems Engineering Dossiers.              |
 +--------------------------------------------------------------------------------------------------------+
-| ALESSANDRO — SYSTEMS QA, SECURITY CO-ARCHITECT & HARDWARE LEAD                                         |
+| ALESSANDRO NICOLINI — SYSTEMS QA, SECURITY CO-ARCHITECT & HARDWARE LEAD                                |
 +--------------------------------------------------------------------------------------------------------+
 | • Systems Quality Assurance & Testbench Engineering:                                                  |
 |   - Leadership of continuous integration testing, soak tests, and non-functional verification suites.   |
@@ -69,4 +69,4 @@ Developed as a private high-technology R&D initiative in memory-safe systems pro
 **November 2026**
 
 - **Fabio Malagutti** — Lead Systems Architect  
-- **Alessandro** — Systems QA & Security Co-Architect
+- **Alessandro Nicolini** — Systems QA & Security Co-Architect

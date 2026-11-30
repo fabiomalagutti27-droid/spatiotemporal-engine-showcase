@@ -1,7 +1,7 @@
 # 📊 Multi-Hardware Empirical Benchmark Report & Verification Log
 
 > **Progetto:** Spatiotemporal Semantic MCP Engine  
-> **Autori:** Fabio Malagutti (Lead Architect) & Alessandro (`@MiServeRDC`) (Systems QA & Security)  
+> **Autori:** Fabio Malagutti (Lead Architect) & Alessandro Nicolini (`@MiServeRDC`) (Systems QA & Security)  
 > **Data:** Novembre 2026  
 > **Standard di Certificazione:** Zero-Panic Rust 2024, Darwin Mach VM Telemetry, OLS Linear Regression Memory Leak Verification
 

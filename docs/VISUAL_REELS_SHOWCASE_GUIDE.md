@@ -1,7 +1,7 @@
 # Operator Guide: 4 Targeted Deep-Dive Visual Demonstration Reels
 
 **Spatiotemporal Semantic MCP Engine — Blocco AT (Fasi 176–178)**  
-*Authors: Fabio Malagutti (Lead Architect) & Alessandro (Systems QA & Security)*  
+*Authors: Fabio Malagutti (Lead Architect) & Alessandro Nicolini (Systems QA & Security)*  
 *Architecture: High-Performance Multi-Sensor Fusion & Industrial Autonomous Robotics*
 
 ---
@@ -161,4 +161,4 @@ target/showcase/reels/
 - **Zero-Leakage Invariant:** All generated reels, videos, `.rrd` files, and terminal logs are automatically scanned by `AirGapScanner`. No source code (`.rs`), private filesystem paths, or developer credentials leak into public artifacts.
 - **Dual Authorship Attribution:**
   - **Fabio Malagutti:** Lead Architect (Core Spatiotemporal Engine, Mathematical Formalisms, Rust Implementation).
-  - **Alessandro:** Systems QA & Security (Air-Gap Verification, Packaging Automation, Cross-Platform Validation).
+  - **Alessandro Nicolini:** Systems QA & Security (Air-Gap Verification, Packaging Automation, Cross-Platform Validation).

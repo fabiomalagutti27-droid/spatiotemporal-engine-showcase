@@ -1,6 +1,6 @@
 # 45-Second Master Showcase Recording & Telemetry Guide (Phase 172 — Blocco AR3)
 
-**Authors:** Fabio Malagutti (Lead Architect) & Alessandro (Systems QA & Security)  
+**Authors:** Fabio Malagutti (Lead Architect) & Alessandro Nicolini (Systems QA & Security)  
 **Domain Focus:** Real-Time Multimodal Spatial Computing & Mission-Critical Telemetry  
 **System Module:** `crates/engine-cli`, `crates/rerun-bridge`, `crates/mcp-server`
 

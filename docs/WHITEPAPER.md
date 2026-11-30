@@ -1,7 +1,7 @@
 # Spatiotemporal Semantic MCP Engine: An Edge-Native, Memory-Safe Architecture for Real-Time Multimodal Spatial Intelligence
 
 **Lead Systems Architect:** Fabio Malagutti  
-**Systems QA & Security Co-Architect:** Alessandro  
+**Systems QA & Security Co-Architect:** Alessandro Nicolini  
 **Publication Date:** November 2026  
 **Document Version:** 2.5.0 (Enterprise Architecture Whitepaper)  
 **Domain Application:** Industrial Edge AI, Autonomous Robotics & Spatial Digital Twins  
